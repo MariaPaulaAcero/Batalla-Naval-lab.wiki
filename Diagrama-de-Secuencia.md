@@ -1,0 +1,1 @@
+![Metodos](https://user-images.githubusercontent.com/78038428/108638491-7fcf3a80-745d-11eb-8fab-8088dbe9a0b5.png)
