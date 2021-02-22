@@ -1,1 +1,1 @@
-Welcome to the Batalla-Naval-lab wiki!![Diagrama de clases final (3)](https://user-images.githubusercontent.com/78038428/108638200-06831800-745c-11eb-920d-b755c7980059.png)
+[Diagrama de clases final (3)](https://user-images.githubusercontent.com/78038428/108638200-06831800-745c-11eb-920d-b755c7980059.png)
