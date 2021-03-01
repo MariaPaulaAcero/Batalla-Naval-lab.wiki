@@ -5,3 +5,4 @@
 
 ![Untitled Diagram (2)](https://user-images.githubusercontent.com/78038428/109451703-ff3fa980-7a1b-11eb-9e61-75690373c76b.png)
 
+![Diagramas de secuencia](https://user-images.githubusercontent.com/78038428/109451893-8ab93a80-7a1c-11eb-8c9c-477f1b3d1c13.png)
